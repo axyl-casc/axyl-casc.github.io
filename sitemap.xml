@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://axyl-casc.github.io/</loc><priority>1.0</priority></url>
+  <url><loc>https://axyl-casc.github.io/other_projects</loc><priority>0.8</priority></url>
+  <url><loc>https://axyl-casc.github.io/tech-stack</loc><priority>0.7</priority></url>
+  <url><loc>https://axyl-casc.github.io/other_hobbies</loc><priority>0.4</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/beginner-go-ai-game</loc><priority>0.9</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/goguesser</loc><priority>0.9</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/infinite-mind-games-wiki-docs</loc><priority>0.8</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/assembly-board-game</loc><priority>0.8</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/anscombes-quartet-research</loc><priority>0.7</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/defender-remake-atari-st</loc><priority>0.6</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/fancy-pants-outfitters-react-demo</loc><priority>0.5</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/linux-shell-development</loc><priority>0.5</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/cpu-scheduler</loc><priority>0.5</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/airplane-package-scheduler</loc><priority>0.5</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/daily-training-game</loc><priority>0.4</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/dice-simulator</loc><priority>0.4</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/axyl-casc-portfolio-website</loc><priority>0.4</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/go-library</loc><priority>0.5</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/custom-pc-builds-operating-systems</loc><priority>0.3</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/raspberry-pi-handheld-computer</loc><priority>0.3</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/debian-home-lab-self-hosted-server</loc><priority>0.4</priority></url>
+  <url><loc>https://axyl-casc.github.io/hobbies/baduk-go</loc><priority>0.3</priority></url>
+  <url><loc>https://axyl-casc.github.io/hobbies/rock-climbing</loc><priority>0.3</priority></url>
+  <url><loc>https://axyl-casc.github.io/hobbies/sports-history</loc><priority>0.2</priority></url>
+  <url><loc>https://axyl-casc.github.io/hobbies/bird-watching</loc><priority>0.2</priority></url>
+</urlset>

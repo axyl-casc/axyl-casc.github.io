@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://axyl-casc.github.io/sitemap.xml
