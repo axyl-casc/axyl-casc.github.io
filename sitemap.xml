@@ -18,6 +18,8 @@
   <url><loc>https://axyl-casc.github.io/projects/dice-simulator</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://axyl-casc.github.io/projects/axyl-casc-portfolio-website</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://axyl-casc.github.io/projects/go-library</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/the-warring-varini</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://axyl-casc.github.io/projects/egyptian-glyphs</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://axyl-casc.github.io/projects/custom-pc-builds-operating-systems</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://axyl-casc.github.io/projects/raspberry-pi-handheld-computer</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://axyl-casc.github.io/projects/debian-home-lab-self-hosted-server</loc><lastmod>2026-11-20</lastmod><priority>0.7</priority></url>
@@ -52,11 +54,13 @@
   <url><loc>https://axyl-casc.github.io/tags/java</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/javascript</loc><lastmod>2026-11-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/linux</loc><lastmod>2026-11-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://axyl-casc.github.io/tags/mathematics</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/mobile-app</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/networking</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/node-js</loc><lastmod>2026-11-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/offline-first</loc><lastmod>2026-11-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/on-device-llm</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
+  <url><loc>https://axyl-casc.github.io/tags/oop</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/operating-systems</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/optimization</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/plotly-js</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
@@ -68,6 +72,7 @@
   <url><loc>https://axyl-casc.github.io/tags/research</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/self-hosting</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/server</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
+  <url><loc>https://axyl-casc.github.io/tags/simulation</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/software-engineering</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/sql</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/sqlite</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
@@ -80,4 +85,5 @@
   <url><loc>https://axyl-casc.github.io/tags/visualization</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/web-app</loc><lastmod>2026-11-20</lastmod><priority>0.5</priority></url>
   <url><loc>https://axyl-casc.github.io/tags/web-development</loc><lastmod>2026-11-20</lastmod><priority>0.5</priority></url>
+  <url><loc>https://axyl-casc.github.io/tags/windows</loc><lastmod>2026-11-20</lastmod><priority>0.4</priority></url>
 </urlset>
