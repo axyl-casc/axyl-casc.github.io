@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,32 +10,20 @@
     />
     <title>Page not found | Axyl Carefoot-Schulz</title>
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
+    <script>
+      try {
+        if (localStorage.getItem('page-theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch {
+        // This standalone page also works without storage.
+      }
+    </script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DKYPwHqf.css">
     <style>
       :root {
-        color-scheme: light dark;
-        --bg: #eef2ff;
-        --card: rgba(255, 255, 255, 0.82);
-        --text: #0f172a;
-        --muted: #475569;
-        --primary: #4338ca;
-        --primary-text: #ffffff;
-        --border: rgba(15, 23, 42, 0.1);
-      }
-
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0f172a;
-          --card: rgba(30, 41, 59, 0.78);
-          --text: #e2e8f0;
-          --muted: #94a3b8;
-          --primary: #a5b4fc;
-          --primary-text: #0f172a;
-          --border: rgba(226, 232, 240, 0.14);
-        }
-      }
-
-      * {
-        box-sizing: border-box;
+        --text: oklch(var(--bc));
+        --muted: oklch(var(--bc) / 0.8);
+        --primary: oklch(var(--p));
+        --primary-text: oklch(var(--pc));
       }
 
       body {
@@ -44,10 +32,7 @@
         display: grid;
         place-items: center;
         padding: 24px;
-        background:
-          radial-gradient(circle at 15% 10%, rgba(129, 140, 248, 0.35), transparent 38%),
-          radial-gradient(circle at 85% 85%, rgba(56, 189, 248, 0.28), transparent 40%),
-          var(--bg);
+        background: oklch(var(--b2));
         color: var(--text);
         font-family: "Segoe UI", "Segoe UI Variable Display", system-ui, -apple-system, sans-serif;
         -webkit-font-smoothing: antialiased;
@@ -56,17 +41,15 @@
       main {
         width: min(100%, 640px);
         padding: 44px 36px;
-        border: 1px solid var(--border);
-        border-radius: 24px;
-        background: var(--card);
-        box-shadow: 0 24px 70px -30px rgba(15, 23, 42, 0.45);
-        backdrop-filter: blur(18px);
+        border: 1px solid oklch(var(--bc) / 0.15);
+        border-radius: 12px;
+        background: oklch(var(--b1));
         text-align: center;
       }
 
       .eyebrow {
         margin: 0;
-        color: var(--primary);
+        color: oklch(var(--s));
         font-size: 12px;
         font-weight: 800;
         letter-spacing: 0.22em;
@@ -75,6 +58,7 @@
 
       h1 {
         margin: 12px 0 0;
+        font-weight: 800;
         font-size: clamp(2rem, 6vw, 3.25rem);
         letter-spacing: -0.04em;
         line-height: 1.05;
@@ -102,8 +86,8 @@
         justify-content: center;
         min-height: 42px;
         padding: 0 20px;
-        border: 1px solid var(--border);
-        border-radius: 999px;
+        border: 1px solid var(--control-edge);
+        border-radius: 6px;
         color: var(--text);
         font-size: 14px;
         font-weight: 600;
