@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script id="page-theme">
       (() => {
-        const requested = new URLSearchParams(location.search).get('theme');
+        const params = new URLSearchParams(location.search);
+        const short = params.get('t');
+        const requested = short === 'l' ? 'light' : short === 'd' ? 'dark' : params.get('theme');
         let theme = requested;
         try {
           if (requested === 'light' || requested === 'dark') {
@@ -48,7 +50,7 @@
     <meta name="google-site-verification" content="OSiyzNuZR7ms-ttPH_yH_Sn5-zGMMRIRo7uxLeycl5U" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
     <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
-    <script type="module" crossorigin src="/assets/index-ZK0tDv2E.js"></script>
+    <script type="module" crossorigin src="/assets/index-BjQdx2UV.js"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://axyl-casc.github.io/tags/integration#page","url":"https://axyl-casc.github.io/tags/integration","name":"Integration Projects & Experience | Axyl Carefoot-Schulz","description":"Explore 3 projects, roles, technologies, and coursework items tagged Integration by Axyl Carefoot-Schulz, a software developer in Calgary.","isPartOf":{"@id":"https://axyl-casc.github.io/#website"},"inLanguage":"en","about":{"@type":"Thing","name":"Integration"}},{"@type":"ItemList","@id":"https://axyl-casc.github.io/tags/integration#items","name":"Integration projects and experience","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"name":"Companion Baduk","url":"https://axyl-casc.github.io/projects/beginner-go-ai-game"},{"@type":"ListItem","position":2,"name":"Robocode Python Relay","url":"https://axyl-casc.github.io/projects/robocode-python-relay"},{"@type":"ListItem","position":3,"name":"How I use AI agents and check their work","url":"https://axyl-casc.github.io/projects/multi-agent-workflow-orchestration"}]},{"@type":"BreadcrumbList","@id":"https://axyl-casc.github.io/tags/integration#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axyl-casc.github.io/"},{"@type":"ListItem","position":2,"name":"Tag: Integration","item":"https://axyl-casc.github.io/tags/integration"}]}]}</script>
   </head>
   <body>

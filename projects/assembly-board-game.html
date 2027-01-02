@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script id="page-theme">
       (() => {
-        const requested = new URLSearchParams(location.search).get('theme');
+        const params = new URLSearchParams(location.search);
+        const short = params.get('t');
+        const requested = short === 'l' ? 'light' : short === 'd' ? 'dark' : params.get('theme');
         let theme = requested;
         try {
           if (requested === 'light' || requested === 'dark') {
@@ -46,7 +48,7 @@
     <meta name="google-site-verification" content="OSiyzNuZR7ms-ttPH_yH_Sn5-zGMMRIRo7uxLeycl5U" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
     <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
-    <script type="module" crossorigin src="/assets/index-ZK0tDv2E.js"></script>
+    <script type="module" crossorigin src="/assets/index-BjQdx2UV.js"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["VideoGame","SoftwareApplication"],"@id":"https://axyl-casc.github.io/projects/assembly-board-game#project","url":"https://axyl-casc.github.io/projects/assembly-board-game","name":"Compiled","headline":"Compiled","description":"An offline strategy game for iOS and Android that teaches assembly through a shared 4-bit CPU.","image":["https://axyl-casc.github.io/assets/v1-1-16-board-staged-DU71_DaM.png","https://axyl-casc.github.io/assets/v1-1-16-board-after-turn-Bd8mqTbj.png","https://axyl-casc.github.io/assets/v1-1-16-main-menu-BZb0EkyC.png","https://axyl-casc.github.io/assets/v1-1-16-tutorial-directory-ChZz3_Gi.png","https://axyl-casc.github.io/assets/v1-1-16-tutorial-practice-CVCMt8rK.png","https://axyl-casc.github.io/assets/v1-1-16-dictionary-D8WZWzH4.png"],"author":{"@type":"Person","@id":"https://axyl-casc.github.io/#person","name":"Axyl Carefoot-Schulz","url":"https://axyl-casc.github.io/"},"isPartOf":{"@id":"https://axyl-casc.github.io/#website"},"mainEntityOfPage":"https://axyl-casc.github.io/projects/assembly-board-game","inLanguage":"en","keywords":"React Native, Expo, AsyncStorage, TypeScript, Node.js, Simulation, Monte Carlo Tree Search, Automated Testing, iOS, Android, Assembly, Mobile App, Game Development, Education","sameAs":["https://zxnashx.itch.io/compiled","https://apps.apple.com/us/app/compiled/id6829077065","https://play.google.com/store/apps/details?id=com.compiled.game","https://axyl-casc.github.io/CompiledWebsite/"],"operatingSystem":"Android, iOS","applicationCategory":"GameApplication"},{"@type":"BreadcrumbList","@id":"https://axyl-casc.github.io/projects/assembly-board-game#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axyl-casc.github.io/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://axyl-casc.github.io/#projects"},{"@type":"ListItem","position":3,"name":"Compiled","item":"https://axyl-casc.github.io/projects/assembly-board-game"}]}]}</script>
   </head>
   <body>

@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script id="page-theme">
       (() => {
-        const requested = new URLSearchParams(location.search).get('theme');
+        const params = new URLSearchParams(location.search);
+        const short = params.get('t');
+        const requested = short === 'l' ? 'light' : short === 'd' ? 'dark' : params.get('theme');
         let theme = requested;
         try {
           if (requested === 'light' || requested === 'dark') {
@@ -48,7 +50,7 @@
     <meta name="google-site-verification" content="OSiyzNuZR7ms-ttPH_yH_Sn5-zGMMRIRo7uxLeycl5U" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
     <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
-    <script type="module" crossorigin src="/assets/index-ZK0tDv2E.js"></script>
+    <script type="module" crossorigin src="/assets/index-BjQdx2UV.js"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://axyl-casc.github.io/hobbies/rock-climbing#page","url":"https://axyl-casc.github.io/hobbies/rock-climbing","name":"Rock Climbing","description":"Indoor bouldering and climbing with a focus on route reading, technical movement, and progressive problem-solving.","isPartOf":{"@id":"https://axyl-casc.github.io/#website"},"about":{"@type":"Thing","name":"Rock Climbing"},"author":{"@id":"https://axyl-casc.github.io/#person"},"inLanguage":"en"},{"@type":"BreadcrumbList","@id":"https://axyl-casc.github.io/hobbies/rock-climbing#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axyl-casc.github.io/"},{"@type":"ListItem","position":2,"name":"Hobbies","item":"https://axyl-casc.github.io/#hobbies"},{"@type":"ListItem","position":3,"name":"Rock Climbing","item":"https://axyl-casc.github.io/hobbies/rock-climbing"}]}]}</script>
   </head>
   <body>

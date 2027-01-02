@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script id="page-theme">
       (() => {
-        const requested = new URLSearchParams(location.search).get('theme');
+        const params = new URLSearchParams(location.search);
+        const short = params.get('t');
+        const requested = short === 'l' ? 'light' : short === 'd' ? 'dark' : params.get('theme');
         let theme = requested;
         try {
           if (requested === 'light' || requested === 'dark') {
@@ -48,7 +50,7 @@
     <meta name="google-site-verification" content="OSiyzNuZR7ms-ttPH_yH_Sn5-zGMMRIRo7uxLeycl5U" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
     <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
-    <script type="module" crossorigin src="/assets/index-ZK0tDv2E.js"></script>
+    <script type="module" crossorigin src="/assets/index-BjQdx2UV.js"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://axyl-casc.github.io/tags/game-development#page","url":"https://axyl-casc.github.io/tags/game-development","name":"Game Development Projects & Experience | Axyl Carefoot-Schulz","description":"Explore 8 projects, roles, technologies, and coursework items tagged Game Development by Axyl Carefoot-Schulz, a software developer in Calgary.","isPartOf":{"@id":"https://axyl-casc.github.io/#website"},"inLanguage":"en","about":{"@type":"Thing","name":"Game Development"}},{"@type":"ItemList","@id":"https://axyl-casc.github.io/tags/game-development#items","name":"Game Development projects and experience","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"name":"Defender on Atari ST","url":"https://axyl-casc.github.io/projects/defender-remake-atari-st"},{"@type":"ListItem","position":2,"name":"Compiled","url":"https://axyl-casc.github.io/projects/assembly-board-game"},{"@type":"ListItem","position":3,"name":"The Warring Varini","url":"https://axyl-casc.github.io/projects/the-warring-varini"},{"@type":"ListItem","position":4,"name":"Electron","url":"https://axyl-casc.github.io/tech-stack#electron"},{"@type":"ListItem","position":5,"name":"Data Viz & Board Interfaces (Canvas / WGo.js)","url":"https://axyl-casc.github.io/tech-stack#data-viz-boards"},{"@type":"ListItem","position":6,"name":"C & C++","url":"https://axyl-casc.github.io/tech-stack#c-cpp"},{"@type":"ListItem","position":7,"name":"Assembly","url":"https://axyl-casc.github.io/tech-stack#assembly"},{"@type":"ListItem","position":8,"name":"Steam (Desktop Distribution)","url":"https://axyl-casc.github.io/tech-stack#steam"}]},{"@type":"BreadcrumbList","@id":"https://axyl-casc.github.io/tags/game-development#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axyl-casc.github.io/"},{"@type":"ListItem","position":2,"name":"Tag: Game Development","item":"https://axyl-casc.github.io/tags/game-development"}]}]}</script>
   </head>
   <body>

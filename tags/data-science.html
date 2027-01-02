@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script id="page-theme">
       (() => {
-        const requested = new URLSearchParams(location.search).get('theme');
+        const params = new URLSearchParams(location.search);
+        const short = params.get('t');
+        const requested = short === 'l' ? 'light' : short === 'd' ? 'dark' : params.get('theme');
         let theme = requested;
         try {
           if (requested === 'light' || requested === 'dark') {
@@ -48,7 +50,7 @@
     <meta name="google-site-verification" content="OSiyzNuZR7ms-ttPH_yH_Sn5-zGMMRIRo7uxLeycl5U" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
     <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
-    <script type="module" crossorigin src="/assets/index-ZK0tDv2E.js"></script>
+    <script type="module" crossorigin src="/assets/index-BjQdx2UV.js"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://axyl-casc.github.io/tags/data-science#page","url":"https://axyl-casc.github.io/tags/data-science","name":"Data Science Projects & Experience | Axyl Carefoot-Schulz","description":"Explore 1 project, role, technology, or coursework item tagged Data Science by Axyl Carefoot-Schulz, a software developer in Calgary.","isPartOf":{"@id":"https://axyl-casc.github.io/#website"},"inLanguage":"en","about":{"@type":"Thing","name":"Data Science"}},{"@type":"ItemList","@id":"https://axyl-casc.github.io/tags/data-science#items","name":"Data Science projects and experience","numberOfItems":1,"itemListElement":[{"@type":"ListItem","position":1,"name":"Python","url":"https://axyl-casc.github.io/tech-stack#python"}]},{"@type":"BreadcrumbList","@id":"https://axyl-casc.github.io/tags/data-science#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axyl-casc.github.io/"},{"@type":"ListItem","position":2,"name":"Tag: Data Science","item":"https://axyl-casc.github.io/tags/data-science"}]}]}</script>
   </head>
   <body>

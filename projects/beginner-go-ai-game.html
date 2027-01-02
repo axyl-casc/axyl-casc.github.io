@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script id="page-theme">
       (() => {
-        const requested = new URLSearchParams(location.search).get('theme');
+        const params = new URLSearchParams(location.search);
+        const short = params.get('t');
+        const requested = short === 'l' ? 'light' : short === 'd' ? 'dark' : params.get('theme');
         let theme = requested;
         try {
           if (requested === 'light' || requested === 'dark') {
@@ -46,7 +48,7 @@
     <meta name="google-site-verification" content="OSiyzNuZR7ms-ttPH_yH_Sn5-zGMMRIRo7uxLeycl5U" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
     <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
-    <script type="module" crossorigin src="/assets/index-ZK0tDv2E.js"></script>
+    <script type="module" crossorigin src="/assets/index-BjQdx2UV.js"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["VideoGame","SoftwareApplication"],"@id":"https://axyl-casc.github.io/projects/beginner-go-ai-game#project","url":"https://axyl-casc.github.io/projects/beginner-go-ai-game","name":"Companion Baduk","headline":"Companion Baduk","description":"An offline Go tutor for Windows. A Python engine evaluates moves and a local language model explains them.","image":["https://axyl-casc.github.io/assets/midgame_play_screenshot-DRPSjA-V.webp","https://axyl-casc.github.io/assets/intro_screenshot-DDGiV-YA.webp","https://axyl-casc.github.io/assets/match_setup-kBhAEvTK.webp","https://axyl-casc.github.io/assets/play_screenshot-BGjrA6jp.webp","https://axyl-casc.github.io/assets/analysis_screenshot-CkTxSu8C.webp","https://axyl-casc.github.io/assets/puzzles_screenshot-DeWUa0Ee.webp"],"author":{"@type":"Person","@id":"https://axyl-casc.github.io/#person","name":"Axyl Carefoot-Schulz","url":"https://axyl-casc.github.io/"},"isPartOf":{"@id":"https://axyl-casc.github.io/#website"},"mainEntityOfPage":"https://axyl-casc.github.io/projects/beginner-go-ai-game","inLanguage":"en","keywords":"Python, Electron, Node.js, SQLite, Applied AI, On-device LLM, Monte Carlo Search, Heuristic Evaluation, Algorithms, Desktop App, Automated Testing, Integration, Artificial Intelligence","sameAs":["https://store.steampowered.com/app/4698830/Companion_Baduk/","https://axyl-casc.github.io/CompanionBadukWebsite/"],"operatingSystem":"Windows","applicationCategory":"GameApplication","datePublished":"2026-10-23"},{"@type":"BreadcrumbList","@id":"https://axyl-casc.github.io/projects/beginner-go-ai-game#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axyl-casc.github.io/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://axyl-casc.github.io/#projects"},{"@type":"ListItem","position":3,"name":"Companion Baduk","item":"https://axyl-casc.github.io/projects/beginner-go-ai-game"}]}]}</script>
   </head>
   <body>

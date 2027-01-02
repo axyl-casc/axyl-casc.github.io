@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script id="page-theme">
       (() => {
-        const requested = new URLSearchParams(location.search).get('theme');
+        const params = new URLSearchParams(location.search);
+        const short = params.get('t');
+        const requested = short === 'l' ? 'light' : short === 'd' ? 'dark' : params.get('theme');
         let theme = requested;
         try {
           if (requested === 'light' || requested === 'dark') {
@@ -46,7 +48,7 @@
     <meta name="google-site-verification" content="OSiyzNuZR7ms-ttPH_yH_Sn5-zGMMRIRo7uxLeycl5U" />
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
     <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
-    <script type="module" crossorigin src="/assets/index-ZK0tDv2E.js"></script>
+    <script type="module" crossorigin src="/assets/index-BjQdx2UV.js"></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["VideoGame","SoftwareApplication"],"@id":"https://axyl-casc.github.io/projects/defender-remake-atari-st#project","url":"https://axyl-casc.github.io/projects/defender-remake-atari-st","name":"Defender on Atari ST","headline":"Defender on Atari ST","description":"For my COMP 2659 course project, I worked with C and Motorola 68000 assembly to handle keyboard input, mouse packets and display timing on the Atari ST.","image":["https://axyl-casc.github.io/assets/gameplay-DkFLnHZK.png","https://axyl-casc.github.io/assets/menu-B24OfEnE.png"],"author":{"@type":"Person","@id":"https://axyl-casc.github.io/#person","name":"Axyl Carefoot-Schulz","url":"https://axyl-casc.github.io/"},"isPartOf":{"@id":"https://axyl-casc.github.io/#website"},"mainEntityOfPage":"https://axyl-casc.github.io/projects/defender-remake-atari-st","inLanguage":"en","keywords":"C / C++, 68000 Assembly, Systems Programming, Hardware ISRs, Concurrency, Game Development","sameAs":["https://github.com/axyl-casc/DefenderRemake"],"applicationCategory":"GameApplication"},{"@type":"BreadcrumbList","@id":"https://axyl-casc.github.io/projects/defender-remake-atari-st#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axyl-casc.github.io/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://axyl-casc.github.io/other_projects"},{"@type":"ListItem","position":3,"name":"Defender on Atari ST","item":"https://axyl-casc.github.io/projects/defender-remake-atari-st"}]}]}</script>
   </head>
   <body>
