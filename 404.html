@@ -10,14 +10,27 @@
     />
     <title>Page not found | Axyl Carefoot-Schulz</title>
     <link rel="icon" type="image/x-icon" href="/icon.ico" />
-    <script>
-      try {
-        if (localStorage.getItem('page-theme') === 'light') document.documentElement.dataset.theme = 'light';
-      } catch {
-        // This standalone page also works without storage.
-      }
+    <script id="page-theme">
+      (() => {
+        const requested = new URLSearchParams(location.search).get('theme');
+        let theme = requested;
+        try {
+          if (requested === 'light' || requested === 'dark') {
+            localStorage.setItem('page-theme', requested);
+          } else {
+            theme = localStorage.getItem('page-theme');
+          }
+        } catch {
+          // Explicit card links also work when storage is blocked.
+        }
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
     </script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DKYPwHqf.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-BKn4jkNp.css">
     <style>
       :root {
         --text: oklch(var(--bc));
